@@ -1,0 +1,11 @@
+{
+  "name": "my-skills",
+  "owner": { "name": "TrapNewz" },
+  "plugins": [
+    {
+      "name": "find-skills",
+      "source": "./plugins/find-skills",
+      "description": "Find agent skills. Synced daily from vercel-labs/skills."
+    }
+  ]
+}
