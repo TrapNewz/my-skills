@@ -79,6 +79,15 @@ Once loaded, this skill applies to every message in this chat until the user tur
 
 What the user wants, as written in the hub note, applies to your work too.
 
+## Get the right skills
+
+After loading or creating a project, and again when a task turns to something new, check whether a skill would clearly help with it.
+
+1. **Use what is installed first,** including the skills listed under `## Skills` in the hub note.
+2. **If something is missing, search** with the `find-skills` skill, for what this task or project needs. Without `find-skills`, search the web or [skills.sh](https://skills.sh). Small tasks you can already do well need no search.
+3. **Suggest at most three,** one line each: what it does, who made it, why it helps here. Prefer known sources, and ones that update by themselves. Install only after the user says yes, because a skill is instructions from someone else. If you can't install it here, say how they can.
+4. **Go on with the task meanwhile.** Under `## Skills` in the hub note, log the skills that helped and the ones the user turned down, so the next agent neither searches nor asks again.
+
 ## New project
 
 Create a project the brain doesn't know as soon as you know what it is, so that it exists even if the chat is cut off. A one-off question or throwaway script is not a project.
@@ -103,6 +112,7 @@ tags: []
 - YYYY-MM-DD: started. <Where it stands now.>
 
 ## What the user wants
+## Skills
 ## Decisions
 ## Next steps
 ## Sessions

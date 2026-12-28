@@ -21,5 +21,6 @@ Your notes are plain Markdown in a folder or private repo that **you** own. They
 
 ## Good to know
 
+- It looks for skills that fit your project and suggests them. It works best with `find-skills`, from the same marketplace. Nothing is installed without your yes.
 - **Keep your brain private.** It holds notes about your work. Setup checks this for GitHub repos.
 - It needs a place where Claude can read and write files, such as Claude Code. In a chat without that, Claude gives you the note to paste in yourself.
