@@ -13,6 +13,11 @@
       "name": "obsidian-plugin-dev",
       "source": "./plugins/obsidian-plugin-dev",
       "description": "Obsidian plugin development guide. Synced daily from gapmiss/obsidian-plugin-skill."
+    },
+    {
+      "name": "ubrain",
+      "source": "./plugins/ubrain",
+      "description": "Shared memory for AI agents, kept as Markdown notes you own."
     }
   ]
 }

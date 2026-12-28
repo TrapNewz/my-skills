@@ -1,0 +1,6 @@
+{
+  "name": "ubrain",
+  "description": "Shared memory for AI agents, kept as Markdown notes you own. Loads where a project stands and logs each finished task.",
+  "author": { "name": "TrapNewz" },
+  "license": "MIT"
+}
