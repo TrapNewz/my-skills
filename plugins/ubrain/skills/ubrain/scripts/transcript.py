@@ -106,8 +106,13 @@ def main():
 
     title = clean(title).replace('"', "'")
     # "-claude" keeps it apart from what a hook writes for the same chat.
-    note = brain / "transcripts" / f"{first}-{project}-{chat.stem[:8]}-claude.md"
-    note.parent.mkdir(exist_ok=True)
+    # brain.md can name a folder for them: "claude-transcripts: <folder>" at its top.
+    wish = re.search(r"(?m)^claude-transcripts:[ \t]*[\"']?([^\"'\r\n]+)", (brain / "brain.md").read_text(encoding="utf-8"))
+    folder = (brain / (wish[1].strip() if wish else "transcripts")).resolve()
+    if brain.resolve() not in folder.parents:
+        sys.exit("The folder for transcripts has to be inside the brain.")
+    note = folder / f"{first}-{project}-{chat.stem[:8]}-claude.md"
+    note.parent.mkdir(parents=True, exist_ok=True)
     note.write_text(f"""---
 type: transcript
 project: {project}

@@ -187,6 +187,7 @@ Write for an agent who knows nothing about this chat. Give exact things: file pa
 `transcripts/` holds whole chats, for looking up exact words later. Session notes stay the place for what matters.
 
 - **Hooks may write there too.** Some users have hooks that save every chat by themselves. A hook replaces its own file, so never edit a file you didn't make. Yours ends in `-claude.md`, which no hook uses: `YYYY-MM-DD-<Project>-<first 8 signs of the session>-claude.md`.
+- **Where:** in `transcripts/`, or in the folder that `claude-transcripts: <folder>` at the top of `brain.md` names. The script follows it.
 - **When:** if the user asks for it. Also with a log, if `brain.md` asks for it and no hook runs here, as in most cloud sessions.
 - **How:** in Claude Code, run the script beside this file. It costs hardly any tokens and only replaces its own note:
   `python3 -I scripts/transcript.py <brain folder> <Project> "<title>"`
