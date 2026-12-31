@@ -18,6 +18,7 @@ Your notes are plain Markdown in a folder or private repo that **you** own. They
 | `/ubrain full my-app` | Read everything about it first |
 | `/ubrain log` | Save now |
 | `/ubrain new my-app` | Start a new project |
+| `/ubrain transcript` | Save this chat word for word (Claude Code) |
 
 ## Good to know
 
